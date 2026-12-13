@@ -4,10 +4,19 @@ import { SceneTabs } from "@/components/scene-tabs";
 import { MethodImages } from "@/components/method-images";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import datasets from "@/lib/datasets.json";
-import type { DatasetMeta } from "@/lib/types";
+import type { DatasetMeta, MethodMeta } from "@/lib/types";
 import { ResultsTable } from "@/components/results-table";
 import { MetricsTimePlot } from "@/components/metrics-time-plot";
 import results from "@/lib/results.json";
+import methods from "@/lib/methods.json";
+
+// A dataset-only submission should not be compared to methods across all datasets.
+const datasetOnly = new Set(
+  (methods as MethodMeta[])
+    .filter((method) => method.exclude_from_all)
+    .map((method) => method.method_name),
+);
+const allResults = results.filter((row) => !datasetOnly.has(row.method_name));
 
 type MetricType = "psnr" | "ssim" | "lpips";
 
@@ -72,12 +81,12 @@ export function DatasetTabs() {
           selectedScene={selectedScene}
         />
         <ResultsTable
-          results={results}
+          results={allResults}
           onMethodSelect={handleMethodSelect}
           selectedMethod={selectedMethod}
         />
         <MetricsTimePlot 
-          results={results} 
+          results={allResults}
           selectedMetric={selectedMetric}
           onMetricChange={handleMetricChange}
         />

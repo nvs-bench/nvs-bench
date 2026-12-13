@@ -1370,6 +1370,96 @@
     "max_gpu_memory": 29647
   },
   {
+    "method_name": "room-signal",
+    "dataset_name": "mipnerf360",
+    "scene_name": "bicycle",
+    "psnr": 25.106355590820314,
+    "ssim": 0.7544825315475464,
+    "lpips": 0.2105960315465927,
+    "time": 191.5,
+    "max_gpu_memory": 3886
+  },
+  {
+    "method_name": "room-signal",
+    "dataset_name": "mipnerf360",
+    "scene_name": "bonsai",
+    "psnr": 31.916153057201488,
+    "ssim": 0.9319605698456636,
+    "lpips": 0.19949527004280607,
+    "time": 211.97,
+    "max_gpu_memory": 2696
+  },
+  {
+    "method_name": "room-signal",
+    "dataset_name": "mipnerf360",
+    "scene_name": "counter",
+    "psnr": 28.860894266764323,
+    "ssim": 0.8995020548502605,
+    "lpips": 0.22484794159730276,
+    "time": 225.98,
+    "max_gpu_memory": 2745
+  },
+  {
+    "method_name": "room-signal",
+    "dataset_name": "mipnerf360",
+    "scene_name": "flowers",
+    "psnr": 21.440400903875176,
+    "ssim": 0.592772514982657,
+    "lpips": 0.33602646264162933,
+    "time": 287.33,
+    "max_gpu_memory": 3168
+  },
+  {
+    "method_name": "room-signal",
+    "dataset_name": "mipnerf360",
+    "scene_name": "garden",
+    "psnr": 27.214885711669922,
+    "ssim": 0.8590769097208977,
+    "lpips": 0.11270254695167144,
+    "time": 185.12,
+    "max_gpu_memory": 3816
+  },
+  {
+    "method_name": "room-signal",
+    "dataset_name": "mipnerf360",
+    "scene_name": "kitchen",
+    "psnr": 30.716484669276646,
+    "ssim": 0.9203396712030684,
+    "lpips": 0.1417144204889025,
+    "time": 144.44,
+    "max_gpu_memory": 2878
+  },
+  {
+    "method_name": "room-signal",
+    "dataset_name": "mipnerf360",
+    "scene_name": "room",
+    "psnr": 31.232765246660282,
+    "ssim": 0.907936942883027,
+    "lpips": 0.239324661783683,
+    "time": 156.88,
+    "max_gpu_memory": 2600
+  },
+  {
+    "method_name": "room-signal",
+    "dataset_name": "mipnerf360",
+    "scene_name": "stump",
+    "psnr": 26.59951424598694,
+    "ssim": 0.7673077136278152,
+    "lpips": 0.23139345925301313,
+    "time": 209.44,
+    "max_gpu_memory": 3538
+  },
+  {
+    "method_name": "room-signal",
+    "dataset_name": "mipnerf360",
+    "scene_name": "treehill",
+    "psnr": 22.24417209625244,
+    "ssim": 0.6238356365097893,
+    "lpips": 0.34325213233629864,
+    "time": 385.8,
+    "max_gpu_memory": 3146
+  },
+  {
     "method_name": "triangle-splatting",
     "dataset_name": "deepblending",
     "scene_name": "drjohnson",
