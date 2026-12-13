@@ -1,0 +1,1 @@
+{"method_name": "room-signal", "dataset_name": "mipnerf360", "scene_name": "stump", "psnr": 26.59951424598694, "ssim": 0.7673077136278152, "lpips": 0.23139345925301313, "time": 209.44, "max_gpu_memory": 3538}

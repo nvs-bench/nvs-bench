@@ -1,0 +1,1 @@
+{"method_name": "room-signal", "dataset_name": "mipnerf360", "scene_name": "treehill", "psnr": 22.24417209625244, "ssim": 0.6238356365097893, "lpips": 0.34325213233629864, "time": 385.8, "max_gpu_memory": 3146}

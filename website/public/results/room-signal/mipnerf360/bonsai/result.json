@@ -1,0 +1,1 @@
+{"method_name": "room-signal", "dataset_name": "mipnerf360", "scene_name": "bonsai", "psnr": 31.916153057201488, "ssim": 0.9319605698456636, "lpips": 0.19949527004280607, "time": 211.97, "max_gpu_memory": 2696}

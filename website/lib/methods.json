@@ -43,5 +43,11 @@
     "method_name": "on-the-fly-nvs",
     "method_display_name": "On-the-fly NVS",
     "method_url": "https://github.com/N-Demir/on-the-fly-nvs/blob/main/nvs-bench/eval.sh"
+  },
+  {
+    "method_name": "room-signal",
+    "method_display_name": "Room Signal (pretrained)",
+    "method_url": "https://github.com/PapsZhong/room-signal",
+    "exclude_from_all": true
   }
 ]
